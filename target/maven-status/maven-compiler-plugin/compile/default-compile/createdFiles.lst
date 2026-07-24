@@ -1,0 +1,6 @@
+com\tareas\view\TareaView.class
+com\tareas\connection\DatabaseConnection.class
+com\tareas\model\TareaDAO.class
+com\tareas\controller\TareaController.class
+com\tareas\model\Tarea.class
+com\tareas\Main.class
