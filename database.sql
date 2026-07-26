@@ -7,3 +7,4 @@ CREATE TABLE IF NOT EXISTS tareas (
     descripcion TEXT,
     completada BOOLEAN DEFAULT FALSE
 );
+oe chibolo sanaso cuando nos veamos te voy a metere harto rocoto klk
